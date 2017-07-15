@@ -1,3 +1,14 @@
+SLR results:
+
+[[images/KIDS/res/blocks_zp.png]]
+
+block distribution:
+
+[[images/KIDS/res/blocks_distribution.png]]
+
+#######################################################################
+
+
 block_1 plots
 
 full_egregious_outliers_removed:
