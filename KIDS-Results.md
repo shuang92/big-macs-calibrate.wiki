@@ -1,1 +1,3 @@
-test edit
+Block_1 plots:
+full_egregious_outliers_removed
+[[images/KIDS/block_1/qc__R_G_I_MAG_AUTO_R-MAG_AUTO_I_MAG_AUTO_G-MAG_AUTO_R_full_egregious_outliers_removed_.png]]
