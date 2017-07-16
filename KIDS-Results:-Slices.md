@@ -1,10 +1,18 @@
-SLR results:
 
-[[images/KIDS/res/blocks_zp.png]]
+both block_4 and bock_5 are cut into 5 slices according to their R-Magnitudes.
 
-block distribution:
+Here's the SLR results from the slices.
 
-[[images/KIDS/res/blocks_distribution.png]]
+block_4:
+
+[[images/KIDS/block_4/zp.png]]
+
+block_5
+
+[[images/KIDS/block_5/zp.png]]
+
+
+Big-Macs plots:
 
 #######################################################################
 ##################### slices from block_4 #############################
