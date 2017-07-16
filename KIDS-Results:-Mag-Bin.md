@@ -1,7 +1,18 @@
 
-both block_4 and bock_5 are cut into 5 slices according to their R-Magnitudes.
+Bin bock_4 and block_5 into 5 magnitude bins. 
 
-Here's the SLR results from the slices.
+Bin 1: r mag < 18
+
+Bin 2: 18 - 19
+
+Bin 3: 19 - 20
+
+Bin 4: 20 - 21
+
+Bin 5: > 21
+
+
+Below are the SLR results for the bins.
 
 block_4:
 
@@ -15,11 +26,11 @@ block_5
 Big-Macs plots:
 
 #######################################################################
-##################### slices from block_4 #############################
+##################### bins from block_4 #############################
 #######################################################################
 
 
-slice_1 plots
+bin 1
 
 full_egregious_outliers_removed:
 
@@ -36,7 +47,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_2 plots
+bin 2
 
 full_egregious_outliers_removed:
 
@@ -53,7 +64,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_3 plots
+bin 3
 
 full_egregious_outliers_removed:
 
@@ -70,7 +81,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_4 plots
+bin 4
 
 full_egregious_outliers_removed:
 
@@ -87,7 +98,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_5 plots
+bin 5
 
 full_egregious_outliers_removed:
 
@@ -106,7 +117,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_1 plots
+bin 1
 
 full_egregious_outliers_removed:
 
@@ -123,7 +134,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_2 plots
+bin 2
 
 full_egregious_outliers_removed:
 
@@ -141,7 +152,7 @@ full_outliers_removed:
 
 
 
-slice_3 plots
+bin 3
 
 full_egregious_outliers_removed:
 
@@ -158,7 +169,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_4 plots
+bin 4
 
 full_egregious_outliers_removed:
 
@@ -175,7 +186,7 @@ full_outliers_removed:
 #######################################################################
 
 
-slice_5 plots
+bin 5
 
 full_egregious_outliers_removed:
 
