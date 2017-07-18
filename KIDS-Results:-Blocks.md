@@ -7,6 +7,7 @@ block distribution:
 [[images/KIDS/res/blocks_distribution.png]]
 
 Reddening and Extinction:
+
 Block    E(B-V)_SFD   A_u     A_g     A_r     A_i
 
 1 	   0.013      0.068   0.050   0.036   0.028 
